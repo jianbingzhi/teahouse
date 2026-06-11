@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#20312d"/>
+  <circle cx="148" cy="164" r="68" fill="#111817"/>
+  <circle cx="364" cy="164" r="68" fill="#111817"/>
+  <circle cx="256" cy="268" r="174" fill="#f7f8f5"/>
+  <ellipse cx="196" cy="236" rx="48" ry="58" fill="#111817" transform="rotate(-22 196 236)"/>
+  <ellipse cx="316" cy="236" rx="48" ry="58" fill="#111817" transform="rotate(22 316 236)"/>
+  <circle cx="211" cy="224" r="12" fill="#ffffff"/>
+  <circle cx="301" cy="224" r="12" fill="#ffffff"/>
+  <path d="M232 292c12 14 36 14 48 0" fill="none" stroke="#20312d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M152 360h208" stroke="#146b5c" stroke-width="34" stroke-linecap="round"/>
+  <path d="M172 360c18 42 150 42 168 0" fill="none" stroke="#c35f2a" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#f0c46b">茶</text>
+</svg>
